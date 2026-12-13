@@ -104,5 +104,3 @@ Sensitivity analysis will examine how alternative correlation and PCA thresholds
 ## Related Work
 
 Principal Component Analysis (PCA) is a widely used approach to dimensionality reduction. The [scikit-learn PCA documentation](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html) describes the implementation used in this project.
-
-The goal of this project is to apply correlation screening and PCA in a reproducible workflow tailored to right-turn crash data, rather than to develop a new dimensionality reduction algorithm. The selected variables and descriptive results provide a basis for future crash severity modeling.
