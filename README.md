@@ -18,17 +18,23 @@ The project aim to analyze how roadway geometric and traffic characteristics are
 The project environment is defined in environment.yml.
 
 Create the Conda environment from the repository root:
-'''
+
+```bash
 conda env create -f environment.yml
-'''
+```
+
 Activate the environment:
-'''
+
+```bash
 conda activate cmse802
-'''
+```
+
 Then start JupyterLab:
-'''
+
+```bash
 jupyter lab
-'''
+``` 
+
 ## **Testing and Validation**
 Before running pytest, make sure the cmse802 environment is activated. Run this command from the repository root: 
 
