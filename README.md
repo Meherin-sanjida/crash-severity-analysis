@@ -42,11 +42,15 @@ conda activate cmse802
 
 Run the tests using either command:
 
-python -m pytes
+```bash
+python -m pytest
+```
 
 or
 
+```bash
 make test
+```
 
 Expected result: 9 tests passed. 
 
