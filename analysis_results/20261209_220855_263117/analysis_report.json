@@ -1,0 +1,66 @@
+{
+    "input_file": "C:\\GitHub\\crash-severity-analysis\\data\\right_turn_crashes.csv",
+    "repository_tests": "Passed",
+    "notebook_validation": "Passed",
+    "original_rows": 1918,
+    "complete_predictor_rows": 1911,
+    "constant_variables_removed": [
+        "MotorcycleInvolved"
+    ],
+    "correlation_threshold": 0.5,
+    "correlation_priority_variables": [
+        "RightTurnType"
+    ],
+    "correlation_retained_variables": [
+        "Location",
+        "SchoolZone",
+        "LanesStreet1",
+        "LanesStreet",
+        "LeftTurnLane",
+        "RaisedMedian",
+        "ParkingLane",
+        "BusLane",
+        "BicycleLane",
+        "RTOR",
+        "RightTurnType",
+        "SpeedLimit",
+        "Ln(AADT)",
+        "RoadIntersectType",
+        "RoadEnvironment",
+        "SignalControl",
+        "CrashTime",
+        "VehCrashType",
+        "Weather",
+        "PedestrianInvolved",
+        "BicycleInvolvement",
+        "DriverLevelFactors",
+        "AlcoholInvolved"
+    ],
+    "correlation_removed_variables": [
+        "NumVehicles"
+    ],
+    "variance_threshold": 0.8,
+    "retained_components": 18,
+    "explained_variance": 0.8026016271413373,
+    "importance_threshold": 0.8,
+    "selected_features": [
+        "RightTurnType",
+        "CrashTime",
+        "LanesStreet1",
+        "SpeedLimit",
+        "LanesStreet",
+        "DriverLevelFactors",
+        "RTOR",
+        "SchoolZone",
+        "Weather",
+        "PedestrianInvolved",
+        "BicycleInvolvement",
+        "VehCrashType",
+        "RoadIntersectType",
+        "RoadEnvironment",
+        "AlcoholInvolved",
+        "Location"
+    ],
+    "retained_component_importance": 0.8140219692663894,
+    "rightturn_summary_rows": 1918
+}

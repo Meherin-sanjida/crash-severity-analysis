@@ -1,0 +1,4 @@
+Variable 1,Variable 2,Association,Method,Variable 1 status,Variable 2 status
+VehCrashType,NumVehicles,0.6618774845616728,Bias-corrected Cramer's V,Retained,Removed
+BicycleInvolvement,NumVehicles,0.5560301393012963,Bias-corrected Cramer's V,Retained,Removed
+PedestrianInvolved,NumVehicles,0.5456360503655293,Bias-corrected Cramer's V,Retained,Removed
