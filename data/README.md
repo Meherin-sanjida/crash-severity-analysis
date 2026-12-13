@@ -1,6 +1,3 @@
-Stores raw and processed datasets.
-Example: CSV files, Excel files, or any data required for analysis.
-
-For Milestone 2, the dataset is used to demonstrate the initial computational
-workflow, including data loading, basic cleaning, and
-visualization.
+This directory contains the combined CSV file required for crash severity analysis. The CSV file includes -
+1. Police-reported crash database from Nevada between 2019 and 2023; and
+2. Extracted roadway geometric features/variables from Google Street View.

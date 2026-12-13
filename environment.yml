@@ -12,6 +12,7 @@ dependencies:
   - notebook
   - ipykernel
   - pytest
+  - make
   - platformdirs
   - pip
   - ruff
